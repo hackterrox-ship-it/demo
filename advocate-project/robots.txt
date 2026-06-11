@@ -1,0 +1,9 @@
+# Advocate Website - Robots.txt
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /uploads/
+
+# Sitemap
+Sitemap: http://localhost/advocate-project/sitemap.xml
